@@ -4,7 +4,7 @@ import base64
     
 # ----- Page configs (tab title, favicon) -----
 st.set_page_config(
-    page_title="<Your Name> Portfolio",
+    page_title="Sebastian Zumbado's Portfolio",
     page_icon="📊",
 )
 
@@ -16,12 +16,12 @@ def home_page():
         st.header("Introduction to Programming Languages for Data")
         st.write("###")
         st.write("***Final Project - Nov 2026***")
-        st.write("**Author:** <your name> ")
+        st.write("**Author:** [Sebastian Zumbado](https://github.com/SebasZN2004)")
         st.write("**Instructor:** [Enric Domingo](https://github.com/enricd)")
 
 
     # ----- Top title -----
-    st.html("""<div style="text-align: center;"><h1 style="text-align: center;">👋 Hi! My name is Enric</h1></div>""")  # TODO: Add your name
+    st.html("""<div style="text-align: center;"><h1 style="text-align: center;">👋 Hi! My name is Sebastian</h1></div>""")  # TODO: Add your name
 
 
     # ----- Profile image file -----
@@ -40,7 +40,7 @@ def home_page():
 
 
     # ----- Personal title or short description -----
-    current_role = "Current Role and/or Studies or Description"   # TODO: Change this
+    current_role = "Industrial Engineer - Data Analytics"   # TODO: Change this
 
     st.html(f"""<div style="text-align: center;"><h4><i>{current_role}</i></h4></div>""")
 
@@ -52,19 +52,17 @@ def home_page():
 
     # TODO: Modify and adapt the following lines to your info, you can add or remove some details if you want
     st.write("""
-    - 🧑‍💻 I am a ML Eng that you are doing
+    - 🧑‍💻 I am an Industrial Engineer specializing in Data Analytics
 
-    - 🛩️ prev: <Previous Experience, Background or Studies>
+    - 🛩️ prev: <Worked at IBM, Studied at Universidad Latina de Costa Rica>
 
-    - ❤️ <Your Passion and/or Interests>
+    - ❤️ <Passionate about fitness and music>
 
-    - 🤖 <Your Personal Projects>
+    - 🤖 <Currently working on improving my skills in Agentic AI and workflow automation>
 
-    - 🏂 <Your Hobbies>
+    - 📫 How to reach me: <szumbado@student.eae.es>
 
-    - 📫 How to reach me: <Your Email>
-
-    - 🏠 Barcelona
+    - 🏠 Barcelona, Spain
     """)
 
     # Feel free to add other points like your Linkedin, Github, Social Media, etc.
