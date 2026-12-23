@@ -54,15 +54,21 @@ def home_page():
     st.write("""
     - 🧑‍💻 I am an Industrial Engineer specializing in Data Analytics
 
-    - 🛩️ prev: <Worked at IBM, Studied at Universidad Latina de Costa Rica>
+    - 🛩️ prev: Worked at IBM, Studied at Universidad Latina de Costa Rica
 
-    - ❤️ <Passionate about fitness and music>
+    - ❤️ Passionate about fitness and music
 
-    - 🤖 <Currently working on improving my skills in Agentic AI and workflow automation>
-
-    - 📫 How to reach me: <szumbado@student.eae.es>
+    - 🤖 Currently working on improving my skills in Agentic AI and workflow automation
 
     - 🏠 Barcelona, Spain
+
+    - 📫 Email: szumbado@student.eae.es
+
+    - 🌐 LinkedIn: [Sebastian Zumbado](www.linkedin.com/in/sebastian-zumbado-156622267)
+    
+    - 👾 Github: [SebasZN2004](https://github.com/SebasZN2004)
+
+    - 📷 Instagram: [@sebaszn2004](https://www.instagram.com/sebas.zumbado/)
     """)
 
     # Feel free to add other points like your Linkedin, Github, Social Media, etc.
