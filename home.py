@@ -68,7 +68,7 @@ def home_page():
     
     - 👾 Github: [SebasZN2004](https://github.com/SebasZN2004)
 
-    - 📷 Instagram: [@sebaszn2004](https://www.instagram.com/sebas.zumbado/)
+    - 📷 Instagram: [sebas.zumbado](https://www.instagram.com/sebas.zumbado/)
     """)
 
     # Feel free to add other points like your Linkedin, Github, Social Media, etc.
