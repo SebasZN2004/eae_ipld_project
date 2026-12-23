@@ -75,7 +75,7 @@ else:
 # ----- Displaying the cropped image and creating a download button to download the image -----
 
 if type(crop_arr) == np.ndarray:
-    st.image(crop_arr, caption="Cropped Image", use_column_width=True)
+    st.image(crop_arr, caption="Cropped Image", width="stretch")
 
     # TODO: Ex. 1.4: Save the cropped image into a new file using a chosen filename.
     buf = io.BytesIO()
